@@ -7,13 +7,17 @@ public class Calcule {
         ArrayList<String> tarefas = new ArrayList<>();
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("=================== GERENCIADOR DE TAREFAS =====================");
-        System.out.println("1- Adicionar Tarefa");
-        System.out.println("2- Listar as Tarefas");
-        System.out.println("3- Remova uma Tarefa");
-        System.out.println("4- Sair");
-        System.out.println("================================================================");
-        System.out.println("Escolha uma opção");
+        int opcao = 0;
+
+        while (opcao != 4) {
+
+            System.out.println("=================== GERENCIADOR DE TAREFAS =====================");
+            System.out.println("1- Adicionar Tarefa");
+            System.out.println("2- Listar as Tarefas");
+            System.out.println("3- Remova uma Tarefa");
+            System.out.println("4- Sair");
+            System.out.println("================================================================");
+            System.out.println("Escolha uma opção");
 
         int opcao = scanner.nextInt();
 
