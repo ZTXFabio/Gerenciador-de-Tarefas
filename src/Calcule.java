@@ -23,6 +23,16 @@ public class Calcule {
             System.out.println("Escreva uma tarefa:");
             tarefas.add(scanner.nextLine());
 
+        } else if (opcao == 2) {
+            for (String tarefa : tarefas) {
+                System.out.println(tarefa);
+            }
+
+        } else if (opcao == 3) {
+            // Remover tarefa
+
+        } else if (opcao == 4) {
+            // Sair
         }
 
     }
