@@ -32,8 +32,8 @@ public class Calcule {
                     System.out.println(tarefa);
                 }
 
-        } else if (opcao == 3) {
-            // Remover tarefa
+            } else if (opcao == 3) {
+                // Remover tarefa
 
         } else if (opcao == 4) {
             // Sair
