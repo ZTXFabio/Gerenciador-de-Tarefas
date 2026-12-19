@@ -6,6 +6,7 @@ public class Calcule {
     public static void main(String[] args) {
         ArrayList<String> tarefas = new ArrayList<>();
         Scanner scanner = new Scanner(System.in);
+
         System.out.println("=================== GERENCIADOR DE TAREFAS =====================");
         System.out.println("1- Adicionar Tarefa");
         System.out.println("2- Listar as Tarefas");
