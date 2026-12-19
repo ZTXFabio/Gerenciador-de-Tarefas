@@ -13,8 +13,9 @@ public class Calcule {
         System.out.println("Escolha uma opção");
         int opcao = scanner.nextInt();
         System.out.println("Escreva uma tarefa:");
-        String[] tarefa = {"1", "2","3","4"};
-        System.out.println(tarefa[opcao-1]);
+        tarefas.add(scanner.nextLine());
+
+        }
 
     }
 }
