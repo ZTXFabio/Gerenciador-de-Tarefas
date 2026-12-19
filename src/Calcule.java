@@ -24,8 +24,8 @@ public class Calcule {
             if (opcao == 1) {
                 scanner.nextLine();
 
-            System.out.println("Escreva uma tarefa:");
-            tarefas.add(scanner.nextLine());
+                System.out.println("Escreva uma tarefa:");
+                tarefas.add(scanner.nextLine());
 
         } else if (opcao == 2) {
             for (String tarefa : tarefas) {
