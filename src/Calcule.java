@@ -13,14 +13,8 @@ public class Calcule {
         System.out.println("Escolha uma opção");
         int opcao = scanner.nextInt();
         System.out.println("Escreva uma tarefa:");
-        if (opcao == 1) {
-            System.out.println("Tarefa Adicionada");
-        } else if (opcao == 2) {
-            System.out.println("Tarefas listadas com sucesso!");
-        } else if (opcao == 3){
-            System.out.println("Tarefa Removida");
-        } else if (opcao == 4){
-            System.out.println("Saindo...");
-        }
+        String[] tarefa = {"1", "2","3","4"};
+        System.out.println(tarefa[opcao-1]);
+
     }
 }
