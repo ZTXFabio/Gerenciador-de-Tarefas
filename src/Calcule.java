@@ -35,8 +35,12 @@ public class Calcule {
             } else if (opcao == 3) {
                 // Remover tarefa
 
-        } else if (opcao == 4) {
-            // Sair
+            } else if (opcao == 4) {
+                System.out.println("Saindo do gerenciador...");
+
+            } else {
+                System.out.println("Opção inválida!");
+            }
         }
 
         scanner.close();
