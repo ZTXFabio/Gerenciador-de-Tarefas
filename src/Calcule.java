@@ -35,5 +35,6 @@ public class Calcule {
             // Sair
         }
 
+        scanner.close();
     }
 }
