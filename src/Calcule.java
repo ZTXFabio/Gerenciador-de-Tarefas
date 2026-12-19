@@ -16,8 +16,12 @@ public class Calcule {
         System.out.println("Escolha uma opção");
 
         int opcao = scanner.nextInt();
-        System.out.println("Escreva uma tarefa:");
-        tarefas.add(scanner.nextLine());
+
+        if (opcao == 1) {
+            scanner.nextLine();
+
+            System.out.println("Escreva uma tarefa:");
+            tarefas.add(scanner.nextLine());
 
         }
 
