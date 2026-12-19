@@ -21,8 +21,8 @@ public class Calcule {
 
             opcao = scanner.nextInt();
 
-        if (opcao == 1) {
-            scanner.nextLine();
+            if (opcao == 1) {
+                scanner.nextLine();
 
             System.out.println("Escreva uma tarefa:");
             tarefas.add(scanner.nextLine());
