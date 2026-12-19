@@ -19,7 +19,7 @@ public class Calcule {
             System.out.println("================================================================");
             System.out.println("Escolha uma opção");
 
-        int opcao = scanner.nextInt();
+            opcao = scanner.nextInt();
 
         if (opcao == 1) {
             scanner.nextLine();
